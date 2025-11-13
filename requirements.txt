@@ -1,0 +1,6 @@
+pytest
+nbformat
+notebook
+matplotlib
+pandas
+python-pptx
